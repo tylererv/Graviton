@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/tervin23/Documents/AG/Graviton",
+      "program": "/Users/tervin23/Documents/AG/Graviton/build/Debug/outDebug"
+    }
+  ]
+}
